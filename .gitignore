@@ -141,3 +141,10 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Custom rule for your Vite build folder
+dist/
+
+# Keep your heavy AI media files out of Git
+*.mp4
+*.ipynb
